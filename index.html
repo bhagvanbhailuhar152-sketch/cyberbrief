@@ -29,7 +29,11 @@
       <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
         <a href="#learn">Learn</a>
         <a href="#checkup">Checkup</a>
+        <a href="#privacy">Privacy</a>
         <a href="#response">Response guide</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+          <span aria-hidden="true">☼</span>
+        </button>
         <a class="button button-small" href="#checkup">Run a quick check</a>
       </nav>
     </div>
@@ -169,6 +173,30 @@
       </div>
     </section>
 
+    <section class="section section-alt" id="analyzer" aria-labelledby="analyzer-title">
+      <div class="container analyzer-grid">
+        <div>
+          <p class="eyebrow">Message safety analyzer</p>
+          <h2 id="analyzer-title">Check a suspicious message</h2>
+          <p class="section-copy">Paste a fictional or suspicious message to spot common warning signs. The analysis happens only in your browser.</p>
+          <div class="analyzer-note"><strong>Privacy note:</strong> Do not paste passwords, payment details, or other sensitive information.</div>
+        </div>
+        <article class="card analyzer-card">
+          <label for="message-analyzer">Message or link text</label>
+          <textarea id="message-analyzer" rows="6" placeholder="Paste a sample message here..."></textarea>
+          <button class="button" id="analyze-message" type="button">Analyze sample</button>
+          <div class="analysis-result" id="analysis-result" hidden aria-live="polite">
+            <div class="analysis-score"><span id="analysis-score">0</span><small>risk flags</small></div>
+            <div>
+              <h3 id="analysis-title">Analysis result</h3>
+              <p id="analysis-text"></p>
+              <ul id="analysis-flags"></ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="section" id="checkup" aria-labelledby="checkup-title">
       <div class="container">
         <div class="section-heading checkup-heading">
@@ -178,6 +206,22 @@
           </div>
           <p>Try a fictional password and check the habits you already use. Everything stays in this browser.</p>
         </div>
+
+        <article class="card score-dashboard" aria-labelledby="score-title">
+          <div class="score-ring" id="score-ring" style="--score: 0">
+            <span id="score-value">0</span><small>/100</small>
+          </div>
+          <div class="score-copy">
+            <span class="mini-label">CYBERBRIEF SECURITY SCORE</span>
+            <h3 id="score-title">Your progress dashboard</h3>
+            <p id="score-summary">Complete the checklist and quiz to build your score.</p>
+          </div>
+          <div class="score-breakdown">
+            <span><small>Habits</small><strong id="habit-score">0%</strong></span>
+            <span><small>Quiz</small><strong id="quiz-score-value">0%</strong></span>
+            <span><small>Password demo</small><strong id="password-score-value">0%</strong></span>
+          </div>
+        </article>
 
         <div class="checkup-grid">
           <article class="card demo-card">
@@ -242,6 +286,7 @@
               </label>
             </div>
             <p class="checklist-message" id="checklist-message">Check each habit you already use.</p>
+            <button class="button button-secondary download-button" id="download-checklist" type="button">Download my checklist <span aria-hidden="true">↓</span></button>
           </article>
         </div>
       </div>
@@ -259,8 +304,8 @@
 
         <div class="quiz-shell card">
           <div class="quiz-progress">
-            <span id="quiz-step">Message 1 of 3</span>
-            <div class="quiz-dots" aria-hidden="true"><span class="active"></span><span></span><span></span></div>
+            <span id="quiz-step">Message 1 of 6</span>
+            <div class="quiz-dots" id="quiz-dots" aria-hidden="true"></div>
           </div>
 
           <div id="quiz-question">
@@ -299,6 +344,36 @@
             <p id="quiz-score"></p>
             <button class="button" id="quiz-restart" type="button">Restart quiz</button>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="privacy" aria-labelledby="privacy-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Privacy settings guide</p>
+            <h2 id="privacy-title">Reduce what apps can see</h2>
+          </div>
+          <p>Review these settings in your accounts and devices. Names vary, but the goals are the same.</p>
+        </div>
+        <div class="privacy-grid">
+          <details class="card privacy-card">
+            <summary><span>01</span><strong>Location and tracking</strong><i aria-hidden="true">+</i></summary>
+            <p>Use “ask each time” or only while using the app. Turn off precise location where it is not needed.</p>
+          </details>
+          <details class="card privacy-card">
+            <summary><span>02</span><strong>Contacts and photos</strong><i aria-hidden="true">+</i></summary>
+            <p>Allow access only to the files or contacts the app truly needs. Remove old permissions periodically.</p>
+          </details>
+          <details class="card privacy-card">
+            <summary><span>03</span><strong>Advertising and activity</strong><i aria-hidden="true">+</i></summary>
+            <p>Disable ad personalization, clear optional activity history, and review whether your account uses targeted advertising.</p>
+          </details>
+          <details class="card privacy-card">
+            <summary><span>04</span><strong>Account visibility</strong><i aria-hidden="true">+</i></summary>
+            <p>Limit profile details, search visibility, and contact discovery to people you know or trust.</p>
+          </details>
         </div>
       </div>
     </section>

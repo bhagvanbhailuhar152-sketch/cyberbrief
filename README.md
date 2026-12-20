@@ -2,6 +2,16 @@
 
 CyberBrief is a responsive, browser-only cybersecurity awareness website built with plain HTML, CSS, and JavaScript.
 
+## Features
+
+- Security score dashboard
+- Browser-only suspicious-message analyzer
+- Privacy settings guide
+- Dark/light theme switcher
+- Downloadable security checklist
+- Six fictional phishing scenarios
+- Local progress saving for checklist, quiz score, and theme
+
 ## Preview locally
 
 1. Download or clone this repository.
