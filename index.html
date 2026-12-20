@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="CyberBrief teaches practical cybersecurity habits with a phishing quiz, password demo, and incident response guide.">
+  <title>CyberBrief — Everyday cyber safety</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="CyberBrief home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7.1-4.4 11.7-11 14-6.6-2.3-11-6.9-11-14V7l11-4Z"/><path d="m11.5 16 3 3 6-7"/></svg>
+        </span>
+        <span>Cyber<span>Brief</span></span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#learn">Learn</a>
+        <a href="#checkup">Checkup</a>
+        <a href="#response">Response guide</a>
+        <a class="button button-small" href="#checkup">Run a quick check</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Everyday security, made clear</p>
+          <h1 id="hero-title">Stay safe online.<br><span>Without the jargon.</span></h1>
+          <p class="hero-lead">Build practical habits for protecting your accounts, spotting scams, and responding calmly when something feels wrong.</p>
+          <div class="hero-actions">
+            <a class="button" href="#checkup">Start your checkup <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#learn">Explore the basics</a>
+          </div>
+          <div class="trust-row" aria-label="CyberBrief principles">
+            <span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-9"/></svg> Browser-only demos</span>
+            <span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-9"/></svg> No sign-up needed</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="shield-visual">
+            <svg viewBox="0 0 180 210">
+              <defs>
+                <linearGradient id="shieldFill" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#17d4c8"/>
+                  <stop offset=".55" stop-color="#2a83ff"/>
+                  <stop offset="1" stop-color="#8c5cff"/>
+                </linearGradient>
+              </defs>
+              <path class="shield-shadow" d="M90 8 161 34v57c0 50-28 90-71 108-43-18-71-58-71-108V34L90 8Z"/>
+              <path class="shield-main" d="M90 8 161 34v57c0 50-28 90-71 108-43-18-71-58-71-108V34L90 8Z"/>
+              <path class="shield-check" d="m57 104 24 24 47-55"/>
+            </svg>
+          </div>
+          <div class="float-chip chip-one"><span></span> Protected</div>
+          <div class="float-chip chip-two"><span></span> 4 checks ready</div>
+          <div class="scan-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="learn" aria-labelledby="essentials-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Security essentials</p>
+            <h2 id="essentials-title">Three habits that do most of the work</h2>
+          </div>
+          <p>Small, repeatable actions are stronger than complicated plans you never use.</p>
+        </div>
+
+        <div class="card-grid essentials-grid">
+          <article class="card essential-card">
+            <span class="card-number">01</span>
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3.5 6v6c0 5.5 3.6 8.6 8.5 10 4.9-1.4 8.5-4.5 8.5-10V6L12 3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg>
+            </div>
+            <h3>Pause before links</h3>
+            <p>Unexpected message? Open the official app or type the known website address yourself.</p>
+          </article>
+          <article class="card essential-card">
+            <span class="card-number">02</span>
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></svg>
+            </div>
+            <h3>Protect every account</h3>
+            <p>Use a unique password and multi-factor authentication wherever it is available.</p>
+          </article>
+          <article class="card essential-card">
+            <span class="card-number">03</span>
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            </div>
+            <h3>Keep software current</h3>
+            <p>Updates fix known weaknesses. Turn on automatic updates for your devices and apps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="threat-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Threat awareness</p>
+            <h2 id="threat-title">Know the signs before you act</h2>
+          </div>
+          <p>Scams often rely on urgency, trust, or curiosity. Slow down and inspect the details.</p>
+        </div>
+
+        <div class="card-grid threat-grid">
+          <article class="card threat-card">
+            <div class="threat-top">
+              <span class="threat-icon phishing-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></svg></span>
+              <span class="tag">Most common</span>
+            </div>
+            <h3>Phishing</h3>
+            <p>A fake message tries to make you share data or visit a harmful page.</p>
+            <ul class="warning-list">
+              <li>Urgent request or threat</li>
+              <li>Unusual sender address</li>
+              <li>Unexpected attachments</li>
+            </ul>
+          </article>
+          <article class="card threat-card">
+            <div class="threat-top">
+              <span class="threat-icon takeover-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="m18 3 3 3m0-3-3 3"/></svg></span>
+              <span class="tag">High impact</span>
+            </div>
+            <h3>Account takeover</h3>
+            <p>Someone gains access and can change settings, data, or recovery details.</p>
+            <ul class="warning-list">
+              <li>New sign-in alerts</li>
+              <li>Unknown devices or sessions</li>
+              <li>Password reset you did not request</li>
+            </ul>
+          </article>
+          <article class="card threat-card">
+            <div class="threat-top">
+              <span class="threat-icon download-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg></span>
+              <span class="tag">Hidden risk</span>
+            </div>
+            <h3>Unsafe downloads</h3>
+            <p>A file or installer may hide unwanted software or steal information.</p>
+            <ul class="warning-list">
+              <li>Download from an unknown source</li>
+              <li>File type does not match the claim</li>
+              <li>Tool asks for broad permissions</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="checkup" aria-labelledby="checkup-title">
+      <div class="container">
+        <div class="section-heading checkup-heading">
+          <div>
+            <p class="eyebrow">Personal checkup</p>
+            <h2 id="checkup-title">See where your habits stand</h2>
+          </div>
+          <p>Try a fictional password and check the habits you already use. Everything stays in this browser.</p>
+        </div>
+
+        <div class="checkup-grid">
+          <article class="card demo-card">
+            <div class="card-heading">
+              <div>
+                <span class="mini-label">PASSWORD DEMO</span>
+                <h3>Try a sample password</h3>
+              </div>
+              <span class="browser-only">Browser only</span>
+            </div>
+            <p class="demo-note"><strong>For a fictional example only.</strong> Never enter a real password or a password you use anywhere.</p>
+            <label for="password-demo">Sample password</label>
+            <div class="password-field">
+              <input id="password-demo" type="password" autocomplete="off" spellcheck="false" placeholder="Type a made-up sample">
+              <button type="button" id="toggle-password" aria-label="Show sample password" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+            <div class="strength-meta">
+              <span id="strength-label">No sample entered</span>
+              <span id="strength-score">0 / 4</span>
+            </div>
+            <div class="strength-track" aria-hidden="true"><span id="strength-bar"></span></div>
+            <ul class="criteria-list" id="password-criteria">
+              <li data-rule="length"><span>✓</span> 12 or more characters</li>
+              <li data-rule="case"><span>✓</span> Upper and lowercase letters</li>
+              <li data-rule="number"><span>✓</span> At least one number</li>
+              <li data-rule="symbol"><span>✓</span> At least one symbol</li>
+            </ul>
+            <p class="fine-print">This simple demo checks a few traits only. It is not a complete security audit or a guarantee of strength.</p>
+          </article>
+
+          <article class="card checklist-card">
+            <div class="card-heading">
+              <div>
+                <span class="mini-label">SECURITY CHECKLIST</span>
+                <h3>Build stronger habits</h3>
+              </div>
+              <span class="count-badge" id="check-count" aria-live="polite">0 / 4</span>
+            </div>
+            <div class="progress-track" aria-hidden="true"><span id="check-progress"></span></div>
+            <div class="checklist" id="security-checklist">
+              <label>
+                <input type="checkbox" value="unique">
+                <span class="custom-check" aria-hidden="true"></span>
+                <span><strong>Use unique passwords</strong><small>Different passwords for each important account</small></span>
+              </label>
+              <label>
+                <input type="checkbox" value="mfa">
+                <span class="custom-check" aria-hidden="true"></span>
+                <span><strong>Turn on multi-factor authentication</strong><small>Add a second step when signing in</small></span>
+              </label>
+              <label>
+                <input type="checkbox" value="updates">
+                <span class="custom-check" aria-hidden="true"></span>
+                <span><strong>Keep devices updated</strong><small>Install operating system and app updates</small></span>
+              </label>
+              <label>
+                <input type="checkbox" value="backups">
+                <span class="custom-check" aria-hidden="true"></span>
+                <span><strong>Back up important files</strong><small>Keep a separate, protected copy</small></span>
+              </label>
+            </div>
+            <p class="checklist-message" id="checklist-message">Check each habit you already use.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt quiz-section" aria-labelledby="quiz-title">
+      <div class="container">
+        <div class="section-heading quiz-heading">
+          <div>
+            <p class="eyebrow">Phishing quiz</p>
+            <h2 id="quiz-title">Would you click or verify?</h2>
+          </div>
+          <p>Choose the safer response for each fictional message. There are no real links or accounts involved.</p>
+        </div>
+
+        <div class="quiz-shell card">
+          <div class="quiz-progress">
+            <span id="quiz-step">Message 1 of 3</span>
+            <div class="quiz-dots" aria-hidden="true"><span class="active"></span><span></span><span></span></div>
+          </div>
+
+          <div id="quiz-question">
+            <div class="message-card">
+              <div class="message-meta">
+                <span class="sender-avatar" id="sender-avatar">N</span>
+                <span><strong id="sender-name">Northwind Bank</strong><small id="sender-address">alerts@example.test</small></span>
+                <span class="message-time">Now</span>
+              </div>
+              <p id="message-content">Urgent: Your account has been limited. Confirm your identity within 30 minutes to avoid closure.</p>
+            </div>
+            <p class="quiz-prompt">What would you do?</p>
+            <div class="answer-grid">
+              <button class="answer-button" type="button" data-answer="click">
+                <span class="answer-icon">↗</span>
+                <span><strong>Click the link</strong><small>Open the message's link</small></span>
+              </button>
+              <button class="answer-button safe" type="button" data-answer="verify">
+                <span class="answer-icon">✓</span>
+                <span><strong>Verify independently</strong><small>Use the official app or known site</small></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="quiz-feedback" id="quiz-feedback" hidden>
+            <span class="feedback-icon" id="feedback-icon">✓</span>
+            <div>
+              <h3 id="feedback-title">Good choice</h3>
+              <p id="feedback-text"></p>
+            </div>
+          </div>
+          <button class="button quiz-next" id="quiz-next" type="button" hidden>Next message <span aria-hidden="true">→</span></button>
+          <div class="quiz-result" id="quiz-result" hidden>
+            <span class="result-icon">✓</span>
+            <h3>Quiz complete</h3>
+            <p id="quiz-score"></p>
+            <button class="button" id="quiz-restart" type="button">Restart quiz</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="response" aria-labelledby="response-title">
+      <div class="container">
+        <div class="section-heading response-heading">
+          <div>
+            <p class="eyebrow">Incident response guide</p>
+            <h2 id="response-title">If something feels wrong, take four calm steps</h2>
+          </div>
+          <p>Act quickly, but avoid panic. The goal is to limit damage and restore control.</p>
+        </div>
+
+        <div class="response-grid">
+          <article class="response-step">
+            <span class="step-number">01</span>
+            <div class="step-icon">■</div>
+            <h3>Stop</h3>
+            <p>Do not click, reply, or send more information. Disconnect from the network if you think a device is compromised.</p>
+          </article>
+          <article class="response-step">
+            <span class="step-number">02</span>
+            <div class="step-icon">◉</div>
+            <h3>Secure</h3>
+            <p>Change passwords from a trusted device, review account recovery details, and sign out unknown sessions.</p>
+          </article>
+          <article class="response-step">
+            <span class="step-number">03</span>
+            <div class="step-icon">↗</div>
+            <h3>Report</h3>
+            <p>Tell the affected service or organization through its official support channel. Report scams to the right local authority.</p>
+          </article>
+          <article class="response-step">
+            <span class="step-number">04</span>
+            <div class="step-icon">↻</div>
+            <h3>Recover</h3>
+            <p>Restore from trusted backups, review account activity, and monitor for unusual messages or transactions.</p>
+          </article>
+        </div>
+        <div class="response-callout">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3.5 6v6c0 5.5 3.6 8.6 8.5 10 4.9-1.4 8.5-4.5 8.5-10V6L12 3Z"/><path d="M12 8v5m0 3h.01"/></svg>
+          <p><strong>For serious or financial harm, contact your bank, account provider, or local emergency services.</strong> This guide is educational and does not replace professional incident support.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top" aria-label="CyberBrief home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7.1-4.4 11.7-11 14-6.6-2.3-11-6.9-11-14V7l11-4Z"/><path d="m11.5 16 3 3 6-7"/></svg></span>
+          <span>Cyber<span>Brief</span></span>
+        </a>
+        <p>Practical cyber safety for everyday life.</p>
+      </div>
+      <div class="footer-note">
+        <p><strong>Educational use only.</strong> CyberBrief offers general awareness information, not professional security advice.</p>
+        <p>© <span id="current-year">2026</span> CyberBrief</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
